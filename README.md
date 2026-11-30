@@ -304,4 +304,4 @@ MIT License — see [`LICENSE`](LICENSE).
 
 ---
 
-Built by **Emre Öcel** as an engineering-focused evolution of the original graduation-project prototype.
+Built by **Emre Öcel** ([emreocel.com](https://emreocel.com)) as an engineering-focused evolution of the original graduation-project prototype.
